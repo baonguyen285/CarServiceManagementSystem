@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/controller/CarManageServlet.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/dtos/SalesInvoiceDTO.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/web/login/loginPage.jsp</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/web/customer/CustomerInvoice.jsp</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/controller/UpdateCarsServlet.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/dtos/ServiceTicketDTO.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/controller/UpdateServiceTicketServlet.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/conf/MANIFEST.MF</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/controller/CreateServiceTicketServelet.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/web/sale/AddCustomer.jsp</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/controller/UpdateServiceTicketFinalServlet.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/web/mechanic/mechanicDasboard.jsp</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/controller/AddCarServlet.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/daos/PartDao.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/web/customer/changeProfile.jsp</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/daos/CustomerDAO.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/controller/UpdateServiceServlet.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/web/mechanic/updateService.jsp</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/controller/AddCustomerServlet.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/dtos/CarsDTO.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/dtos/CustomerDTO.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/dtos/ServiceMechanicDTO.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/controller/loginCustomerServlet.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/controller/AddServiceServlet.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/utils/DBUtil.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/web/customer/CustomerWishlist.jsp</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/controller/loginStaffServlet.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/web/WEB-INF/web.xml</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/web/sale/addPart.jsp</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/dtos/ServiceDTO.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/web/customer/CustomerCarsPage.jsp</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/controller/SearchServiceTicketServlet.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/web/customer/customerDasboard.jsp</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/daos/ServiceDAO.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/controller/DeleteCustomerServlet.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/web/WEB-INF/context.xml</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/dtos/PartDTO.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/src/java/controller/AddPartServlet.java</file>
+            <file>file:/D:/4/prj/PROJECT/ASSIGNMENT-JOS-17/ASSIGNMENT-JOS-17/web/META-INF/context.xml</file>
+        </group>
+    </open-files>
+</project-private>
